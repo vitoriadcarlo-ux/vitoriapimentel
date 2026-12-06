@@ -148,6 +148,15 @@ nav a:hover{color:var(--white)}
 .dif h3{font-size:17px;font-weight:600}
 .dif p{font-size:15px;line-height:1.6;color:var(--body);font-weight:300;margin-top:4px}
 @media(max-width:860px){.about{grid-template-columns:1fr;gap:36px}.about .side{position:static;order:2;max-width:420px}}
+.cutpic{background:radial-gradient(120% 90% at 50% 100%,#6a4cf5 0%,#2a1f6b 55%,#141218 100%)}
+.cutpic img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:112%;width:auto!important;object-fit:contain!important}
+.cutpic .pl{position:absolute;left:6%;top:22%;width:26%;height:11%;border-radius:999px;background:var(--lime);transform:rotate(-62deg)}
+.cutpic .dot{position:absolute;right:9%;top:12%;width:13%;aspect-ratio:1;border-radius:50%;background:var(--pink)}
+.cutpic .chip{z-index:2}
+.por2{margin:0;max-width:440px;aspect-ratio:720/1044}
+.por2 .arch{background:var(--ink);top:12%}
+.por2 .pl{background:var(--violet)}
+.dif em{font-family:"Instrument Serif",serif;color:var(--violet);font-size:1.15em}
 .svc{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
 .sv{background:var(--mist);border-radius:24px;padding:26px 24px;display:flex;flex-direction:column;transition:transform .3s}
 .sv:hover{transform:translateY(-4px)}
@@ -252,12 +261,12 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
     <p class="lead rv">Nas duas empresas, eu respondo pela estratégia e pelo marketing junto com a direção. E acompanho a execução de perto, do planejamento até o que vai ao ar.</p>
     <div class="lead2">
       <article class="lc dk rv">
-        <div class="pic"><img src="img/foto-gac.jpg" alt="Vitória Pimentel com a camiseta do GAC Club" style="object-position:50% 18%"><span class="chip">+50 mil vidas</span></div>
+        <div class="pic cutpic"><i class="pl"></i><i class="dot"></i><img src="img/cut-gac.webp" alt="Vitória Pimentel com a camiseta do GAC Club"><span class="chip">+50 mil vidas</span></div>
         <div class="bd">
           <div class="rl">Diretora de Estratégia e Marketing</div>
           <h3>GAC Club<small>Clube de benefícios para pessoas e empresas</small></h3>
           <p>Telemedicina, assistências e descontos para mais de 50 mil vidas. Eu cuido do posicionamento, das campanhas, dos roteiros de vídeo, dos materiais de venda e do treinamento da equipe comercial. Também levo o clube para novos mercados, como o setor público.</p>
-          <div class="chips"><span>Posicionamento B2C e B2B</span><span>Campanhas</span><span>Roteiros de vídeo</span><span>Treinamento de vendas</span><span>Setor público</span></div>
+          <div class="chips"><span>Estratégia e posicionamento</span><span>Comunicação B2C e B2B</span><span>Campanhas e lançamentos</span><span>Roteiros de vídeo</span><span>Instagram</span><span>Identidade das ações</span><span>Revista impressa</span><span>Materiais de venda</span><span>Propostas para empresas parceiras</span><span>Prospecção de empresas</span><span>CRM e funil de vendas</span><span>Fluxos de pré e pós-venda</span><span>Treinamento da equipe comercial</span><span>Gestão do atendimento</span><span>Rede de descontos própria</span><span>Ofertas semanais</span><span>App próprio</span><span>Termo de referência para prefeituras</span></div>
         </div>
       </article>
       <article class="lc rv">
@@ -266,7 +275,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
           <div class="rl">Diretora de Estratégia e Marketing</div>
           <h3>Conecta Brasil<small>Portal de notícias, podcast e TV 24h</small></h3>
           <p>Aqui eu faço de ponta a ponta. Penso a estratégia, criei a identidade e os sites, coloco a TV 24h e as lives no ar e cuido das redes, do YouTube ao Instagram.</p>
-          <div class="chips"><span>Identidade</span><span>Sites e portal</span><span>TV 24h</span><span>Lives</span><span>Redes sociais</span></div>
+          <div class="chips"><span>Estratégia de conteúdo</span><span>Identidade visual</span><span>Portal de notícias</span><span>Criação dos sites</span><span>TV 24h</span><span>Grade de programação</span><span>Podcast</span><span>Lives e transmissões</span><span>Roteiros e pautas</span><span>Edição de vídeo</span><span>Canal no YouTube</span><span>Criação do Instagram</span></div>
         </div>
       </article>
     </div>
@@ -309,8 +318,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
 <section class="mist" id="sobre">
   <div class="wrap about">
     <div class="side">
-      <div class="ph rv"><img src="img/foto-porque.jpg" alt="Vitória Pimentel de blazer preto, olhando para o lado" width="720" height="1280"></div>
-      <div class="nd rv"><svg class="s" viewBox="0 0 120 120" aria-hidden="true"><line x1="22" y1="26" x2="60" y2="100" stroke="#d6ff3f" stroke-width="26" stroke-linecap="round"/><line x1="98" y1="26" x2="60" y2="100" stroke="#cfc2ff" stroke-width="26" stroke-linecap="round"/><circle cx="60" cy="32" r="13" fill="#ff9acb"/></svg><p>Sou autista, tenho TDAH e altas habilidades. Se você trabalhar comigo, vai entender melhor por que eu faço as coisas <em>do jeito que eu faço</em>.</p></div>
+      <div class="figure por2 rv"><div class="arch"></div><i class="pl"></i><i class="dot"></i><img src="img/cut-porque.webp" alt="Vitória Pimentel de blazer preto, olhando para o lado"></div>
     </div>
     <div>
       <div class="idx rv"><b>04</b>Por que comigo</div>
@@ -322,6 +330,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
         <div class="rv"><div class="n">3.</div><div><h3>Do digital ao impresso</h3><p>Redes, site, vídeo, live, TV, apresentação e revista impressa. Cada marca com a sua identidade, coerente em todos os lugares onde aparece.</p></div></div>
         <div class="rv"><div class="n">4.</div><div><h3>Preparo a equipe também</h3><p>Além do material de venda, faço o treinamento de quem vende e atende, com as condições, os limites e as exceções de cada produto.</p></div></div>
         <div class="rv"><div class="n">5.</div><div><h3>Escrevo para áreas sérias</h3><p>Já escrevi para prefeitura, saúde e advocacia. Nessas áreas, o texto precisa estar certo antes de estar bonito.</p></div></div>
+        <div class="rv"><div class="n">6.</div><div><h3>Eu penso diferente</h3><p>Sou autista, tenho TDAH e altas habilidades. Enxergo padrões rápido e conecto coisas que parecem soltas. Se você trabalhar comigo, vai entender melhor por que eu faço as coisas <em>do jeito que eu faço</em>.</p></div></div>
       </div>
     </div>
   </div>
@@ -339,7 +348,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
 
 <section id="como">
   <div class="wrap how">
-    <div class="ph rv"><img src="img/foto-mesa.jpg" alt="Mesa de trabalho com notebook aberto" style="object-position:50% 60%"><span class="chip">Bastidores</span></div>
+    <div class="ph rv"><img src="img/foto-mesa-mock.jpg" alt="Notebook na mesa de trabalho mostrando o site de Vitória Pimentel" style="object-position:50% 55%"><span class="chip">Bastidores</span></div>
     <div>
       <div class="idx rv"><b>06</b>Como funciona</div>
       <h2 class="rv">Você domina o seu negócio. <em>O marketing fica comigo.</em></h2>
