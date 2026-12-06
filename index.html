@@ -10,7 +10,10 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vitória Pimentel">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:image" content="https://vitoriapimentel.com.br/og.jpg?v=3">
+<meta property="og:image" content="https://vitoriapimentel.com.br/og.jpg?v=4">
+<meta property="og:image:secure_url" content="https://vitoriapimentel.com.br/og.jpg?v=4">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="twitter:image" content="https://vitoriapimentel.com.br/og.jpg?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Vitória Pimentel, Diretora de Estratégia e Marketing">
@@ -19,8 +22,11 @@
 <meta name="format-detection" content="telephone=no">
 <link rel="canonical" href="https://vitoriapimentel.com.br/">
 <meta property="og:url" content="https://vitoriapimentel.com.br/">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=4">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4">
+<link rel="shortcut icon" href="/favicon.ico?v=4">
+<link rel="manifest" href="/site.webmanifest?v=4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Sora:wght@300;400;600;700&display=swap">
@@ -84,7 +90,7 @@ nav a:hover{color:var(--white)}
 .role b{font-size:15px;font-weight:600;display:block}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .figure{position:relative;align-self:end;max-width:500px;width:100%;margin-left:auto;aspect-ratio:941/1240}
-.figure .arch{position:absolute;left:4%;right:4%;bottom:0;top:14%;border-radius:999px 999px 0 0;background:linear-gradient(180deg,#cfc2ff,#a998ff)}
+.figure .arch{position:absolute;left:4%;right:4%;bottom:0;top:14%;border-radius:999px 999px 0 0;background:var(--lilac)}
 .figure .dot{position:absolute;right:2%;top:16%;width:15%;aspect-ratio:1;border-radius:50%;background:var(--pink);z-index:2}
 .figure .pl{position:absolute;left:-4%;top:46%;width:30%;height:8%;border-radius:999px;background:var(--lime);transform:rotate(-62deg);z-index:0}
 .figure img{position:absolute;left:0;bottom:0;width:100%;height:auto;z-index:1}
@@ -148,12 +154,14 @@ nav a:hover{color:var(--white)}
 .dif h3{font-size:17px;font-weight:600}
 .dif p{font-size:15px;line-height:1.6;color:var(--body);font-weight:300;margin-top:4px}
 @media(max-width:860px){.about{grid-template-columns:1fr;gap:36px}.about .side{position:static;order:2;max-width:420px}}
-.cutpic{background:radial-gradient(120% 90% at 50% 100%,#6a4cf5 0%,#2a1f6b 55%,#141218 100%)}
-.cutpic img{position:absolute;left:0;top:5%;width:100%!important;height:auto!important;object-fit:contain!important}
-.cutpic .pl{position:absolute;left:5%;top:12%;width:26%;height:11%;border-radius:999px;background:var(--lime);transform:rotate(-62deg)}
+.cutpic{background:var(--lilac)}
+.lc .pic.cutpic{aspect-ratio:4/5}
+.cutpic img{position:absolute;left:0;top:7%;width:100%!important;height:auto!important;object-fit:contain!important}
+.cutpic .pl{position:absolute;left:4%;top:10%;width:24%;height:8%;border-radius:999px;background:var(--violet);transform:rotate(-62deg)}
 .cutpic .dot{z-index:2;position:absolute;right:8%;top:10%;width:13%;aspect-ratio:1;border-radius:50%;background:var(--pink)}
 .cutpic .chip{z-index:2}
-.por2{margin:0;max-width:440px;aspect-ratio:720/1044}
+.por2{margin:0;max-width:420px;aspect-ratio:.86}
+.por2 img{left:4%!important;width:92%!important}
 .por2 .arch{background:var(--ink);top:12%}
 .por2 .pl{background:var(--violet)}
 .dif em{font-family:"Instrument Serif",serif;color:var(--violet);font-size:1.15em}
@@ -261,7 +269,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
     <p class="lead rv">Nas duas empresas, eu respondo pela estratégia e pelo marketing junto com a direção. E acompanho a execução de perto, do planejamento até o que vai ao ar.</p>
     <div class="lead2">
       <article class="lc dk rv">
-        <div class="pic cutpic"><i class="pl"></i><i class="dot"></i><img src="img/cut-gac.webp" alt="Vitória Pimentel com a camiseta do GAC Club"><span class="chip">+50 mil vidas</span></div>
+        <div class="pic cutpic"><i class="pl"></i><i class="dot"></i><img src="img/cut-porque.webp" alt="Vitória Pimentel de blazer preto e camiseta do GAC Club"><span class="chip">+50 mil vidas</span></div>
         <div class="bd">
           <div class="rl">Diretora de Estratégia e Marketing</div>
           <h3>GAC Club<small>Clube de benefícios para pessoas e empresas</small></h3>
@@ -318,7 +326,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
 <section class="mist" id="sobre">
   <div class="wrap about">
     <div class="side">
-      <div class="figure por2 rv"><div class="arch"></div><i class="pl"></i><i class="dot"></i><img src="img/cut-porque.webp" alt="Vitória Pimentel de blazer preto, olhando para o lado"></div>
+      <div class="figure por2 rv"><div class="arch"></div><i class="pl"></i><i class="dot"></i><img src="img/cut-gac.webp" alt="Retrato de Vitória Pimentel"></div>
     </div>
     <div>
       <div class="idx rv"><b>04</b>Por que comigo</div>
