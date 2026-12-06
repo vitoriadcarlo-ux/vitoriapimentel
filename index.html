@@ -120,7 +120,8 @@ nav a:hover{color:var(--white)}
 @media(max-width:860px){.lead2{grid-template-columns:1fr}}
 .brands-sec{padding:clamp(56px,8vw,90px) 0}
 .rows{margin-top:36px;display:flex;flex-direction:column;gap:12px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.row{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch;scroll-behavior:auto}
+.rows{overflow:hidden}
+.row{display:flex;gap:12px;width:max-content;cursor:grab;touch-action:pan-y;will-change:transform;user-select:none;-webkit-user-select:none}
 .row::-webkit-scrollbar{display:none}
 .row.drag{cursor:grabbing}
 .row img{flex:0 0 auto;width:128px;height:128px;border-radius:26px;filter:grayscale(1) contrast(1.05);opacity:.78;transition:filter .35s,opacity .35s;user-select:none;-webkit-user-drag:none}
@@ -250,7 +251,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
       </div>
       <div class="figure rv">
         <div class="arch"></div><i class="pl"></i><i class="dot"></i>
-        <img src="img/hero-cut.webp?v=7" alt="Vitória Pimentel de blazer branco e óculos escuros" width="941" height="1240">
+        <img src="img/hero-cut.webp?v=8" alt="Vitória Pimentel de blazer branco e óculos escuros" width="941" height="1240">
       </div>
     </div>
   </div>
@@ -267,10 +268,10 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
   <div class="wrap">
     <div class="idx rv"><b>01</b>Onde eu lidero</div>
     <h2 class="rv">Cargos de direção, <em>com a mão na massa</em>.</h2>
-    <p class="lead rv">Nas duas empresas, eu respondo pela estratégia e pelo marketing junto com a direção. E acompanho a execução de perto, do planejamento até o que vai ao ar.</p>
+    <p class="lead rv">Nas duas empresas, faço parte da diretoria e respondo pela estratégia e pelo marketing. E acompanho a execução de perto, do planejamento até o que vai ao ar.</p>
     <div class="lead2">
       <article class="lc dk rv">
-        <div class="pic cutpic"><i class="pl"></i><i class="dot"></i><img src="img/cut-bege.webp?v=7" alt="Vitória Pimentel de blazer bege, de braços cruzados"><span class="chip">+50 mil vidas</span></div>
+        <div class="pic cutpic"><i class="pl"></i><i class="dot"></i><img src="img/cut-bege.webp?v=8" alt="Vitória Pimentel de blazer bege, de braços cruzados"><span class="chip">+50 mil vidas</span></div>
         <div class="bd">
           <div class="rl">Diretora de Estratégia e Marketing</div>
           <h3>GAC Club<small>Clube de benefícios para pessoas e empresas</small></h3>
@@ -279,7 +280,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
         </div>
       </article>
       <article class="lc rv">
-        <div class="pic"><img src="img/foto-conecta.jpg?v=7" alt="Bastidores de uma gravação, com Vitória Pimentel à mesa e a câmera em primeiro plano" style="object-position:50% 45%"><span class="chip">Bastidores de gravação</span></div>
+        <div class="pic"><img src="img/foto-conecta.jpg?v=8" alt="Bastidores de uma gravação, com Vitória Pimentel à mesa e a câmera em primeiro plano" style="object-position:50% 45%"><span class="chip">Bastidores de gravação</span></div>
         <div class="bd">
           <div class="rl">Diretora de Estratégia e Marketing</div>
           <h3>Conecta Brasil<small>Portal de notícias, podcast e TV 24h</small></h3>
@@ -298,8 +299,8 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
     <p class="lead rv">Empresas e profissionais de diferentes segmentos, inclusive da área jurídica e da saúde. Arraste para o lado e toque numa marca para ver em cores.</p>
   </div>
   <div class="rows rv">
-    <div class="row" data-dir="1"><img src="img/sq_logo00.jpg?v=7" alt="Fernanda Gadelha Pimentel Advogada" width="280" height="280" draggable="false"><img src="img/sq_logo02.jpg?v=7" alt="Conecta Brasil Podcast" width="280" height="280" draggable="false"><img src="img/sq_logo03.jpg?v=7" alt="Studio C" width="280" height="280" draggable="false"><img src="img/sq_logo04.jpg?v=7" alt="Pimentel Corporate" width="280" height="280" draggable="false"><img src="img/sq_logo05.jpg?v=7" alt="Nayana Cardoso" width="280" height="280" draggable="false"><img src="img/sq_logo06.jpg?v=7" alt="GAC Club" width="280" height="280" draggable="false"><img src="img/sq_logo07.jpg?v=7" alt="Ativa" width="280" height="280" draggable="false"></div>
-    <div class="row" data-dir="-1"><img src="img/sq_logo08.jpg?v=7" alt="Acerto Revisional" width="280" height="280" draggable="false"><img src="img/sq_logo09.jpg?v=7" alt="RedCred" width="280" height="280" draggable="false"><img src="img/sq_logo10.jpg?v=7" alt="Marca atendida" width="280" height="280" draggable="false"><img src="img/sq_logo11.jpg?v=7" alt="Lou Lou" width="280" height="280" draggable="false"><img src="img/sq_logo12.jpg?v=7" alt="Grupo Pimentel" width="280" height="280" draggable="false"><img src="img/sq_logo13.jpg?v=7" alt="Lou Lou Kids" width="280" height="280" draggable="false"><img src="img/sq_logo14.jpg?v=7" alt="Evelyn" width="280" height="280" draggable="false"></div>
+    <div class="row" data-dir="1"><img src="img/sq_logo00.jpg?v=8" alt="Fernanda Gadelha Pimentel Advogada" width="280" height="280" draggable="false"><img src="img/sq_logo02.jpg?v=8" alt="Conecta Brasil Podcast" width="280" height="280" draggable="false"><img src="img/sq_logo03.jpg?v=8" alt="Studio C" width="280" height="280" draggable="false"><img src="img/sq_logo04.jpg?v=8" alt="Pimentel Corporate" width="280" height="280" draggable="false"><img src="img/sq_logo05.jpg?v=8" alt="Nayana Cardoso" width="280" height="280" draggable="false"><img src="img/sq_logo06.jpg?v=8" alt="GAC Club" width="280" height="280" draggable="false"><img src="img/sq_logo07.jpg?v=8" alt="Ativa" width="280" height="280" draggable="false"><img src="img/sq_logo08.jpg?v=8" alt="Acerto Revisional" width="280" height="280" draggable="false"></div>
+    <div class="row" data-dir="-1"><img src="img/sq_logo09.jpg?v=8" alt="RedCred" width="280" height="280" draggable="false"><img src="img/sq_logo10.jpg?v=8" alt="Marca atendida" width="280" height="280" draggable="false"><img src="img/sq_logo11.jpg?v=8" alt="Lou Lou" width="280" height="280" draggable="false"><img src="img/sq_logo12.jpg?v=8" alt="Grupo Pimentel" width="280" height="280" draggable="false"><img src="img/sq_logo13.jpg?v=8" alt="Lou Lou Kids" width="280" height="280" draggable="false"><img src="img/sq_logo14.jpg?v=8" alt="Evelyn" width="280" height="280" draggable="false"><img src="img/sq_logo15.jpg?v=8" alt="SUA Plataforma" width="280" height="280" draggable="false"></div>
   </div>
   <div class="wrap">
     <div class="others">
@@ -327,7 +328,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
 <section class="mist" id="sobre">
   <div class="wrap about">
     <div class="side">
-      <div class="figure por2 rv"><div class="arch"></div><i class="pl"></i><i class="dot"></i><img src="img/cut-porque.webp?v=7" alt="Vitória Pimentel de blazer preto, olhando para o lado"></div>
+      <div class="figure por2 rv"><div class="arch"></div><i class="pl"></i><i class="dot"></i><img src="img/cut-porque.webp?v=8" alt="Vitória Pimentel de blazer preto, olhando para o lado"></div>
     </div>
     <div>
       <div class="idx rv"><b>04</b>Meu jeito de trabalhar</div>
@@ -335,7 +336,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
       <p class="body rv">Antes de pensar em post, campanha ou logo, eu quero entender o negócio. Quem compra, o que precisa ser vendido, o que a empresa consegue entregar. Depois eu faço acontecer e acompanho de perto.</p>
       <div class="dif">
         <div class="rv"><div class="n">1.</div><div><h3>Eu penso e eu faço</h3><p>Não entrego um plano e sumo. Eu mesma coloco em prática e acompanho o resultado.</p></div></div>
-        <div class="rv"><div class="n">2.</div><div><h3>Eu entendo de negócio</h3><p>Ocupo cargo de direção e trabalho ao lado de quem decide. Penso em venda, custo e operação, e não só em comunicação.</p></div></div>
+        <div class="rv"><div class="n">2.</div><div><h3>Eu entendo de negócio</h3><p>Faço parte da diretoria e participo das decisões. Penso em venda, custo e operação, e não só em comunicação.</p></div></div>
         <div class="rv"><div class="n">3.</div><div><h3>Do digital ao impresso</h3><p>Redes, site, vídeo, live, TV, apresentação e revista impressa. Cada marca com a sua identidade, coerente em todos os lugares onde aparece.</p></div></div>
         <div class="rv"><div class="n">4.</div><div><h3>Preparo a equipe também</h3><p>Além do material de venda, faço o treinamento de quem vende e atende, com as condições, os limites e as exceções de cada produto.</p></div></div>
         <div class="rv"><div class="n">5.</div><div><h3>Escrevo para áreas sérias</h3><p>Já escrevi para prefeitura, saúde e advocacia. Nessas áreas, o texto precisa estar certo antes de estar bonito.</p></div></div>
@@ -357,7 +358,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
 
 <section id="como">
   <div class="wrap how">
-    <div class="ph rv"><img src="img/foto-mesa-mock.jpg?v=7" alt="Notebook na mesa de trabalho mostrando o site de Vitória Pimentel" style="object-position:50% 55%"><span class="chip">Bastidores</span></div>
+    <div class="ph rv"><img src="img/foto-mesa-mock.jpg?v=8" alt="Notebook na mesa de trabalho mostrando o site de Vitória Pimentel" style="object-position:50% 55%"><span class="chip">Bastidores</span></div>
     <div>
       <div class="idx rv"><b>06</b>Como eu trabalho</div>
       <h2 class="rv">Estratégia primeiro. <em>Execução de perto.</em></h2>
@@ -408,28 +409,19 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 document.querySelectorAll('.row').forEach(row=>{
   const orig=[...row.children];
   for(let i=0;i<3;i++)orig.forEach(k=>{const c=k.cloneNode();c.alt='';c.setAttribute('aria-hidden','true');row.appendChild(c)});
-  const dir=+row.dataset.dir,speed=.45;
-  let half=0,paused=false,timer=null,pos=0,ready=false;
-  const setup=()=>{half=row.scrollWidth/2;if(!ready){row.scrollLeft=dir<0?half/2:0;ready=true}pos=row.scrollLeft};
-  const hold=()=>{paused=true;clearTimeout(timer)};
-  const release=(ms=1600)=>{clearTimeout(timer);timer=setTimeout(()=>{pos=row.scrollLeft;paused=false},ms)};
-  if(document.readyState==='complete')setup();else addEventListener('load',setup);
-  addEventListener('resize',()=>{half=row.scrollWidth/2});
-  row.addEventListener('touchstart',hold,{passive:true});
-  row.addEventListener('touchend',()=>release(),{passive:true});
-  row.addEventListener('wheel',()=>{hold();release()},{passive:true});
-  let down=false,sx=0,sl=0,moved=false;
-  row.addEventListener('mousedown',e=>{e.preventDefault();down=true;moved=false;sx=e.pageX;sl=row.scrollLeft;hold();row.classList.add('drag')});
-  addEventListener('mouseup',()=>{if(!down)return;down=false;row.classList.remove('drag');release()});
-  addEventListener('mousemove',e=>{if(!down)return;const d=e.pageX-sx;if(Math.abs(d)>4)moved=true;row.scrollLeft=sl-d});
-  row.addEventListener('click',e=>{if(moved)return;const t=e.target.closest('img');if(!t)return;const was=t.classList.contains('on');document.querySelectorAll('.row img.on').forEach(x=>x.classList.remove('on'));if(!was)t.classList.add('on');release(1200)});
-  const tick=()=>{
-    if(half){
-      if(!paused&&!reduce){pos+=speed*dir;row.scrollLeft=pos}
-      if(row.scrollLeft>=half){row.scrollLeft-=half;pos=row.scrollLeft}
-      else if(row.scrollLeft<=1&&dir<0){row.scrollLeft+=half;pos=row.scrollLeft}
-    }
-    requestAnimationFrame(tick)};
+  const dir=+row.dataset.dir,speed=.4;
+  let half=0,x=0,drag=false,sx=0,bx=0,moved=false,tgt=null,resume=0;
+  const measure=()=>{half=row.scrollWidth/2;if(dir<0&&x===0)x=-half/2};
+  const wrap=()=>{if(!half)return;while(x<=-half)x+=half;while(x>0)x-=half};
+  const paint=()=>{row.style.transform='translate3d('+x+'px,0,0)'};
+  if(document.readyState==='complete')measure();else addEventListener('load',measure);
+  addEventListener('resize',measure);
+  row.addEventListener('pointerdown',e=>{drag=true;moved=false;sx=e.clientX;bx=x;tgt=e.target.closest('img');row.setPointerCapture(e.pointerId);row.classList.add('drag')});
+  row.addEventListener('pointermove',e=>{if(!drag)return;const d=e.clientX-sx;if(Math.abs(d)>6)moved=true;x=bx+d;wrap();paint()});
+  const up=()=>{if(!drag)return;drag=false;row.classList.remove('drag');resume=performance.now()+1500;
+    if(!moved&&tgt){const was=tgt.classList.contains('on');document.querySelectorAll('.row img.on').forEach(z=>z.classList.remove('on'));if(!was)tgt.classList.add('on')}};
+  row.addEventListener('pointerup',up);row.addEventListener('pointercancel',up);
+  const tick=t=>{if(half&&!drag&&!reduce&&t>resume){x-=speed*dir;wrap();paint()}requestAnimationFrame(tick)};
   requestAnimationFrame(tick);
 });
 </script>
